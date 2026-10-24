@@ -7,4 +7,3 @@
    }
    list($name,$email,$language) = retrieve_user_profile();
    echo "Name: $name, email: $email, preferred language: $language";
-?>

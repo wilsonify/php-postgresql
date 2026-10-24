@@ -7,5 +7,3 @@ function salestax($price,$tax=.0575) {
 
 $price = 15.47;
 salestax($price);
-
-?>

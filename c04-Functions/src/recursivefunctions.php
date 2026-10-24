@@ -1,7 +1,7 @@
 <?php
 
-function amortizationTable($paymentNum, $periodicPayment, $balance,                
-                           $monthlyInterest) {     
+function amortizationTable($paymentNum, $periodicPayment, $balance,
+                           $monthlyInterest) {
     $paymentInterest = round($balance * $monthlyInterest,2);
     $paymentPrincipal = round($periodicPayment - $paymentInterest,2);
     $newBalance = round($balance - $paymentPrincipal,2);
@@ -15,7 +15,7 @@ function amortizationTable($paymentNum, $periodicPayment, $balance,
      # If balance not yet zero, recursively call amortizationTable()
      if ($newBalance > 0) {
         $paymentNum++;
-        amortizationTable($paymentNum, $periodicPayment, $newBalance, 
+        amortizationTable($paymentNum, $periodicPayment, $newBalance,
                           $monthlyInterest);
      } else {
         exit;
@@ -43,7 +43,7 @@ function amortizationTable($paymentNum, $periodicPayment, $balance,
    # Perform preliminary calculations
    $totalPayments = $termLength * $paymentsPerYear;
    $intCalc = 1 + $interestRate / $paymentsPerYear;
-   $periodicPayment = $balance * pow($intCalc,$totalPayments) * ($intCalc - 1) /  
+   $periodicPayment = $balance * pow($intCalc,$totalPayments) * ($intCalc - 1) /
                                     (pow($intCalc,$totalPayments) - 1);
    $periodicPayment = round($periodicPayment,2);
 
@@ -59,6 +59,3 @@ function amortizationTable($paymentNum, $periodicPayment, $balance,
 
    # Close table
    print "</table>";
-
-
-?>

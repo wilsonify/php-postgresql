@@ -6,5 +6,3 @@ function salestax($price,$tax="") {
 }
 
 salestax(42.00);
-
-?>

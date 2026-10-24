@@ -5,4 +5,3 @@ function generate_footer() {
 }
 
     generate_footer();
-?>
