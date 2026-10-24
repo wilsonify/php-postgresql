@@ -16,7 +16,7 @@ class InvalidEmailException extends Exception {
 
 /* The subscribe class is responsible for validating an e-mail address
     and adding the user e-mail address to the database. */
-class subscribe {
+class Subscribe {
 
    public function validateEmail($email) {
       try {
@@ -52,7 +52,7 @@ $_POST['email'] = "someuser@example.com";
 
 /* Attempt to validate and add address to database. */
 if (isset($_POST['email'])) {
-     $subscribe = new subscribe();
+     $subscribe = new Subscribe();
      if($subscribe->validateEmail($_POST['email'])) {
         $subscribe->subscribeUser($_POST['email']);
      }
