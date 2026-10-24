@@ -4,4 +4,3 @@
     foreach($links as $link) {
         echo "<a href=\"http://$link\">$link</a><br />";
     }
-?>

@@ -2,11 +2,9 @@
 
 $somevar = 15;
 
-function addit() { 
-    GLOBAL $somevar;
-    $somevar++; 
+function addit() {
+    global $somevar;
+    $somevar++;
     print "Somevar is $somevar";
-} 
+}
 addit();
-
-?>

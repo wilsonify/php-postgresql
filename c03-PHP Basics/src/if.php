@@ -1,4 +1,3 @@
 <?php
      $secretNumber = 453;
-     if ($_POST['guess'] == $secretNumber) echo"<p>Congratulations!</p>";
-?>
+     if ($_POST['guess'] == $secretNumber) { echo"<p>Congratulations!</p>"; }

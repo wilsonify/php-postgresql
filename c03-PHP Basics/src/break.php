@@ -8,4 +8,3 @@
          echo "<p>Non-prime number encountered: $randomNumber</p>";
       }
    }
-?>

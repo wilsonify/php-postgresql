@@ -4,4 +4,3 @@
       echo "$count squared = ".pow($count,2). "<br />";
        $count++;
    }
-?>
