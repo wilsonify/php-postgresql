@@ -1,5 +1,5 @@
 <?php
-    class book
+    class Book
     {
         private $title;
         private $isbn;
@@ -28,4 +28,4 @@
         }
     }
 
-    $book = new book("159059519X");
+    $book = new Book("159059519X");

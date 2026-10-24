@@ -1,5 +1,5 @@
 <?php
-    class visitors
+    class Visitors
     {
         private static $visitors = 0;
 
@@ -14,10 +14,10 @@
 
     }
     /* Instantiate the visitors class. */
-    $visits = new visitors();
+    $visits = new Visitors();
 
-    echo visitors::getVisitors()."<br />";
+    echo Visitors::getVisitors()."<br />";
     /* Instantiate another visitors class. */
-    $visits2 = new visitors();
+    $visits2 = new Visitors();
 
-    echo visitors::getVisitors()."<br />";
+    echo Visitors::getVisitors()."<br />";
