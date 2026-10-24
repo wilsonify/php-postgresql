@@ -1,7 +1,7 @@
 <?php
 
-    function sanitize_data(&$value) {
+    function sanitizeData(&$value) {
         $value = strip_tags($value);
     }
 
-    array_walk($_POST['keyword'],"sanitize_data");
+    array_walk($_POST['keyword'],"sanitizeData");

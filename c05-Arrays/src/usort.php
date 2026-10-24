@@ -6,7 +6,7 @@ sort($dates);
 natsort($dates);
 // Array ( [2] => 2-16-2003 [3] => 8-18-2002 [1] => 10-01-2002 [0] => 10-10-2003 )
 
-function DateSort($a, $b) {
+function dateSort($a, $b) {
 
     // If the dates are equal, do nothing.
     if($a == $b) { return 0; }
@@ -31,6 +31,6 @@ function DateSort($a, $b) {
     return ($a > $b) ? 1 : -1;
 }
 
-usort($dates, 'DateSort');
+usort($dates, 'dateSort');
 
 print_r($dates);
