@@ -1,7 +1,7 @@
 <?php
 
    /* Convert timestamp to desired format. */
-   function tstamp_to_date($tstamp) {
+   function tstampToDate($tstamp) {
       return date("m-d-y  g:i:sa", $tstamp);
    }
 
@@ -15,5 +15,5 @@
    /* Output some juicy information about the file. */
    echo "Filename: ".basename($file)."<br />";
    echo "Filesize: ".round(($fileinfo["size"]/1024), 2)." kb <br />";
-   echo "Last accessed: ".tstamp_to_date($fileinfo["atime"])."<br />";
-   echo "Last modified: ".tstamp_to_date($fileinfo["mtime"])."<br />";
+   echo "Last accessed: ".tstampToDate($fileinfo["atime"])."<br />";
+   echo "Last modified: ".tstampToDate($fileinfo["mtime"])."<br />";

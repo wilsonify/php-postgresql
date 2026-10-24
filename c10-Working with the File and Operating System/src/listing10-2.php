@@ -1,5 +1,5 @@
 <?php
-   function directory_size($directory) {
+   function directorySize($directory) {
       $directorySize=0;
 
       /* Open the directory and read its contents. */
@@ -19,7 +19,7 @@
 
                   // New directory, so initiate recursion. */
                   if (is_dir($directory."/".$filename)) {
-                     $directorySize += directory_size($directory."/".$filename);
+                     $directorySize += directorySize($directory."/".$filename);
                   }
             }
         } #endWHILE
@@ -28,8 +28,8 @@
      @closedir($dh);
      return $directorySize;
 
-   } #end directory_size()
+   } #end directorySize()
 
    $directory = "/usr/local/apache2/htdocs/book/chapter10/";
-   $totalSize = round((directory_size($directory) / 1024), 2);
+   $totalSize = round((directorySize($directory) / 1024), 2);
    echo "Directory $directory: ".$totalSize. "kb.";
