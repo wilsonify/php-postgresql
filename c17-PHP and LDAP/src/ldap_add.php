@@ -7,4 +7,3 @@
    $entry["mail"] = "imperatore@example.com";
    ldap_add($ldapconn, $dn, $entry) or die("Could not add new entry!");
    ldap_unbind($ldapconn);
-?>

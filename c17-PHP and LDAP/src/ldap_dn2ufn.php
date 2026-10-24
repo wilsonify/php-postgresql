@@ -4,4 +4,3 @@
 
    /* Convert the DN to a user-friendly format */
    echo ldap_dn2ufn($dn);
-?>

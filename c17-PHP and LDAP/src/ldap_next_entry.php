@@ -15,4 +15,3 @@
       echo "The user's name is $gn[0] $sn[0]<br />";
       $entry = ldap_next_entry($ldapconn, $entry);
    }
-?>

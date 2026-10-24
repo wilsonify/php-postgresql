@@ -13,4 +13,3 @@
    }
 
    ldap_unbind($ldapconn);
-?>

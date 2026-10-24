@@ -7,4 +7,3 @@
 
    /* Perhaps perform additional searches... */
    ldap_unbind($ldapconn);
-?>

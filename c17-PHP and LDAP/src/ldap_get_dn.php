@@ -10,4 +10,3 @@
 
    /* Output the DN of the first entry. */
    echo "DN: ".ldap_get_dn($ldapconn,$fe);
-?>
