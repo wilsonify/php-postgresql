@@ -28,4 +28,4 @@
       echo "<a href=\"$url\">Next Page</a>";
    }
 
-	echo "<p>Pages: ".pageLinks($totalpages, $currentpage, $pagesize, "recordstart")."</p>";
+    echo "<p>Pages: ".pageLinks($totalpages, $currentpage, $pagesize, "recordstart")."</p>";

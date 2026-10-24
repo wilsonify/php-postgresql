@@ -1,5 +1,5 @@
 <?php
-class pgsql {
+class Pgsql {
    private $linkid;      // PostgreSQL link identifier
    private $host;        // PostgreSQL server host
    private $user;        // PostgreSQL user
