@@ -1,9 +1,9 @@
 <?php
-   function retrieve_user_profile() {
+   function retrieveUserProfile() {
       $user[] = "Jason";
       $user[] = "jason@example.com";
       $user[] = "English";
       return $user;
    }
-   list($name,$email,$language) = retrieve_user_profile();
+   list($name,$email,$language) = retrieveUserProfile();
    echo "Name: $name, email: $email, preferred language: $language";
