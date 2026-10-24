@@ -55,4 +55,3 @@ Subnet Mask:<br />
                long2ip($ba - 1)."</li>";
       echo "</ul>";
 }
-?>
