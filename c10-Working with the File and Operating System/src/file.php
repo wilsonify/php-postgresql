@@ -8,4 +8,3 @@
       $email = trim($email);
       echo "<a href=\"mailto:$email\">$name</a> <br />\n";
    }
-?>

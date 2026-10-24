@@ -6,4 +6,3 @@
       list($name, $email) = explode(" ", $user);
       echo "<a href=\"mailto:$email\">$name/a> <br />";
    }
-?>

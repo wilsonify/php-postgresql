@@ -15,4 +15,3 @@
    $fh = fopen("article.html", "wt");
    fwrite($fh, $article);
    fclose($fh);
-?>

@@ -7,8 +7,9 @@
    /* Open the article, and read its contents. */
    $fh = fopen($file, "rt");
 
-   while (!feof($fh))
+   while (!feof($fh)) {
       $article .= fgetss($fh, 1024, $tags);
+   }
 
    fclose($fh);
 
@@ -19,4 +20,3 @@
 
    /* Output the article to the browser. */
    $bytes = readfile($file);
-?>

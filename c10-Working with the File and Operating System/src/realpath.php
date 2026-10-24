@@ -1,5 +1,4 @@
 <?php
      $imgPath = "../../images/cover.gif";
-     $absolutePath = realpath($imgPath); 
+     $absolutePath = realpath($imgPath);
      // Returns /www/htdocs/book/images/cover.gif
-?>

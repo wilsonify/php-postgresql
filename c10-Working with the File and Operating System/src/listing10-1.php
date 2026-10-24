@@ -17,4 +17,3 @@
    echo "Filesize: ".round(($fileinfo["size"]/1024), 2)." kb <br />";
    echo "Last accessed: ".tstamp_to_date($fileinfo["atime"])."<br />";
    echo "Last modified: ".tstamp_to_date($fileinfo["mtime"])."<br />";
-?>

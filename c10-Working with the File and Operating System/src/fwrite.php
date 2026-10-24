@@ -3,4 +3,3 @@
    $fh = fopen("/home/www/data/subscribers.txt", "at");
    fwrite($fh, $subscriberInfo);
    fclose($fh);
-?>

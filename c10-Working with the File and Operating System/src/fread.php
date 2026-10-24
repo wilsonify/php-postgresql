@@ -3,4 +3,3 @@
    $fh = fopen($file, "rt");
    $userdata = fread($fh, filesize($file));
    fclose($fh);
-?>

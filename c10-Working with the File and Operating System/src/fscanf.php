@@ -1,7 +1,7 @@
 <?php
    $fh = fopen("socsecurity.txt", "r");
 
-   /* Parse each SSN in accordance with 
+   /* Parse each SSN in accordance with
       integer-integer-integer format. */
 
    while ($user = fscanf($fh, "%d-%d-%d")) {
@@ -10,4 +10,3 @@
    }
 
    fclose($fh);
-?>
