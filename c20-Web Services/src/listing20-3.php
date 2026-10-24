@@ -9,8 +9,8 @@ require_once "magpie/rss_fetch.inc";
 // Compile array of feeds
 $feeds = array(
 "http://localhost/book/20/blog.xml",
-"http://news.com.com/2547-1_3-0-5.xml",
-"http://slashdot.org/slashdot.rdf");
+"https://news.com.com/2547-1_3-0-5.xml",
+"https://slashdot.org/slashdot.rdf");
 
 // Iterate through each feed
 foreach ($feeds as $feed) {
@@ -32,5 +32,3 @@ foreach ($feeds as $feed) {
    echo "</p>";
 
 }
-
-?>

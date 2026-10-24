@@ -1,5 +1,5 @@
 <?php
-  class boxingQuotes {
+  class BoxingQuotes {
     public function getQuote($boxer) {
       if ($boxer == "Tyson") {
         $quote = "My main objective is to be professional
@@ -18,5 +18,5 @@
 
     $soapserver = new SoapServer("boxing.wsdl");
 
-    $soapserver->setClass("boxingQuotes");
+    $soapserver->setClass("BoxingQuotes");
     $soapserver->handle();
