@@ -5,13 +5,13 @@
       private $name;
 
       # Define a setter for the private $name member.
-      function setName($name) {
-         if ($name == "") echo "Name cannot be blank!";
-         else $this->name = $name;
+      public function setName($name) {
+         if ($name == "") { echo "Name cannot be blank!"; }
+         else { $this->name = $name; }
       }
 
       # Define a getter for the private $name member
-      function getName() {
+      public function getName() {
          return "My name is ".$this->name."<br />";
       }
    } #end Employee class
@@ -19,7 +19,7 @@
    # Define an Executive class that inherits Employee
    class Executive extends Employee {
       # Define a method unique to Employee
-      function pillageCompany() {
+      public function pillageCompany() {
          echo "I'm selling company assets to finance my yacht!";
       }
    } #end Executive class
@@ -35,4 +35,3 @@
 
    # Call the pillageCompany() method
    $exec->pillageCompany();
-?>

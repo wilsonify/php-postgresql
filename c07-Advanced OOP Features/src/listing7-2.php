@@ -16,6 +16,3 @@
    echo "drone1 employeeID: ".$drone1->getEmployeeID()."<br />";
    echo "drone2 employeeID: ".$drone2->getEmployeeID()."<br />";
    echo "drone2 tiecolor: ".$drone2->getTiecolor()."<br />";
-
-
-?>

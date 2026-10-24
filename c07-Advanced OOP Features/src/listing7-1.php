@@ -4,18 +4,18 @@
       private $tiecolor;
 
       // Define a setter and getter for $employeeid
-      function setEmployeeID($employeeid) {
+      public function setEmployeeID($employeeid) {
          $this->employeeid = $employeeid;
       }
-      function getEmployeeID() {
+      public function getEmployeeID() {
          return $this->employeeid;
       }
 
       // Define a setter and getter for $tiecolor
-      function setTiecolor($tiecolor) {
+      public function setTiecolor($tiecolor) {
          $this->tiecolor = $tiecolor;
       }
-      function getTiecolor() {
+      public function getTiecolor() {
          return $this->tiecolor;
       }
    }
@@ -39,4 +39,3 @@
    echo "drone1 tie color: ".$drone1->getTiecolor()."<br />";
    echo "drone2 employeeID: ".$drone2->getEmployeeID()."<br />";
    echo "drone2 tie color: ".$drone2->getTiecolor()."<br />";
-?>
