@@ -16,4 +16,3 @@
 
    # Add vertical whitespace here
    echo "<br>";
-?>
