@@ -5,5 +5,3 @@ $cards = array("jh","js","jd","jc","qh","qs","qd","qc",
 // shuffle the cards
 shuffle($cards);
 print_r($positions);
-
-?>

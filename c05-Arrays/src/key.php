@@ -7,5 +7,3 @@ while($key = key($capitals)) {
     echo $key."<br />";
     next($capitals);
 }
-
-?>

@@ -13,5 +13,3 @@
                           $staff["givenname"],SORT_STRING,SORT_ASC);
 
    print_r($staff);
-
-?>

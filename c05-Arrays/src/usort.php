@@ -1,16 +1,16 @@
 <?php
 $dates = array('10-10-2003', '2-17-2002', '2-16-2003', '1-01-2005', '10-10-2004');
-sort($dates); 
+sort($dates);
 // Array ( [0] => 10-01-2002 [1] => 10-10-2003 [2] => 2-16-2003 [3] => 8-18-2002 )
 
-natsort($dates); 
+natsort($dates);
 // Array ( [2] => 2-16-2003 [3] => 8-18-2002 [1] => 10-01-2002 [0] => 10-10-2003 )
 
 function DateSort($a, $b) {
 
     // If the dates are equal, do nothing.
-    if($a == $b) return 0;
-    
+    if($a == $b) { return 0; }
+
     // Dissassemble dates
     list($amonth, $aday, $ayear) = explode('-',$a);
     list($bmonth, $bday, $byear) = explode('-',$b);
@@ -31,7 +31,6 @@ function DateSort($a, $b) {
     return ($a > $b) ? 1 : -1;
 }
 
-usort($dates, 'DateSort'); 
+usort($dates, 'DateSort');
 
 print_r($dates);
-?>

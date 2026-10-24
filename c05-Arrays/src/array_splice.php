@@ -4,5 +4,3 @@ $states = array("Alabama", "Alaska", "Arizona", "Arkansas", "California", "Conne
 $subset = array_splice($states, 4);
 print_r($states);
 print_r($subset);
-
-?>
