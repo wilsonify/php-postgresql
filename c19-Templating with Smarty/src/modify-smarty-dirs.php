@@ -1,6 +1,6 @@
 <?php
    // Reference the Smarty class library.
-   require("Smarty.class.php");
+   require_once "Smarty.class.php";
 
    // Create a new instance of the Smarty class.
    $smarty = new Smarty;
@@ -8,4 +8,3 @@
    $smarty->compile_dir="/usr/local/lib/php5/smarty/compile_dir/";
    $smarty->config_dir="/usr/local/lib/php5/smarty/config_dir/";
    $smarty->cache_dir="/usr/local/lib/php5/smarty/cache_dir/";
-?>

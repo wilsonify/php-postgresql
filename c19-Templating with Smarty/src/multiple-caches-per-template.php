@@ -1,6 +1,6 @@
 <?php
-   require("Smarty.class.php");
-   require("boxer.class.php");
+   require_once "Smarty.class.php";
+   require_once "boxer.class.php";
 
    $smarty = new Smarty;
 
@@ -12,15 +12,16 @@
       if (!is_cached("boxerbio.tpl", $_GET['boxerid'])) {
          $bx = new boxer();
 
-         if (! $bx->retrieveBoxer($_GET['boxerid']) )
+         if (! $bx->retrieveBoxer($_GET['boxerid']) ) {
               throw new Exception("Boxer not found.");
+         }
 
          // Create the appropriate Smarty variables
          $smarty->assign("name", $bx->getName());
          $smarty->assign("bio", $bx->getBio());
       }
 
-      /* Render the template, caching it and assigning it the name 
+      /* Render the template, caching it and assigning it the name
       * represented by $_GET['boxerid']. If already cached, then
       * retrieve that cached template
       */
@@ -29,4 +30,3 @@
    } catch (Exception $e) {
       echo $e->getMessage();
    }
-?>

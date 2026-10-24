@@ -1,5 +1,5 @@
 <?php
-   require("Smarty.class.php");
+   require_once "Smarty.class.php";
    $smarty = new Smarty;
 
    // Assign two Smarty variables
@@ -8,4 +8,3 @@
 
    // Retrieve and output the template
    $smarty->display("index.tpl");
-?>
