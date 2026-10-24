@@ -5,4 +5,3 @@
           echo "Name: $row[1] (Employee ID: ".$row['empid'].")<br />";
    }
    sqlite_close($sqldb);
-?>

@@ -5,4 +5,3 @@
        echo "Employee: $name <br />";
     }
     sqlite_close($sqldb);
-?>

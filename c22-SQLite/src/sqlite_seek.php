@@ -12,4 +12,3 @@
    list($empid, $name) = sqlite_current($results);
    echo "Randomly chosen employee of the month: $name (Employee ID: $empid)";
    sqlite_close($sqldb);
-?>

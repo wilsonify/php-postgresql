@@ -24,4 +24,3 @@
 
    /* End the database connection. */
    sqlite_close($sqldb);
-?>

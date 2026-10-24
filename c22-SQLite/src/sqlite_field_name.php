@@ -5,4 +5,3 @@
    echo "Field name found at offset #1: ".sqlite_field_name($results,1)."<br />";
    echo "Field name found at offset #2: ".sqlite_field_name($results,2)."<br />";
    sqlite_close($sqldb);
-?>

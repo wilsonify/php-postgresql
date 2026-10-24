@@ -18,7 +18,7 @@
    $sqldb = sqlite_open("mydatabase.db");
 
    /* Register the aggregate function. */
-   sqlite_create_aggregate($sqldb, "computetotalgold", "total_salary", 
+   sqlite_create_aggregate($sqldb, "computetotalgold", "total_salary",
         "convert_to_gold",1);
 
    /* Query the database using the UDF. */
@@ -31,4 +31,3 @@
 
    /* End the database connection. */
    sqlite_close($sqldb);
-?>
