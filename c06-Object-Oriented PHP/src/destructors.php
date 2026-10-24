@@ -1,20 +1,18 @@
 <?php
     class Book
     {
-        private $title;
         private $isbn;
-        private $copies;
 
-        function __construct($isbn)
+        public function __construct($isbn)
         {
+            $this->isbn = $isbn;
             echo "<p>Book class instance created.</p>";
         }
 
-        function __destruct()
+        public function __destruct()
         {
             echo "<p>Book class instance destroyed.</p>";
-        }  
+        }
     }
 
     $book = new Book("1893115852");
-?>

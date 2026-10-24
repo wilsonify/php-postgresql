@@ -3,11 +3,11 @@
     {
         private static $visitors = 0;
 
-        function __construct()
+        public function __construct()
         {
             self::$visitors++;
         }
-            static function getVisitors()
+            public static function getVisitors()
         {
             return self::$visitors;
         }
@@ -21,5 +21,3 @@
     $visits2 = new visitors();
 
     echo visitors::getVisitors()."<br />";
-
-?>
