@@ -3,7 +3,7 @@
     administrator in the case that the e-mail is deemed invalid. */
 class InvalidEmailException extends Exception {
 
-   function __construct($message, $email) {
+   public function __construct($message, $email) {
         $this->message = $message;
         $this->notifyAdmin($email);
    }
@@ -18,12 +18,12 @@ class InvalidEmailException extends Exception {
     and adding the user e-mail address to the database. */
 class subscribe {
 
-   function validateEmail($email) {
+   public function validateEmail($email) {
       try {
          if ($email == "") {
             throw new Exception("You must enter an e-mail address!");
          } else {
-            list($user,$domain) = explode("@", $email);
+            list(,$domain) = explode("@", $email);
             if (! checkdnsrr($domain, "MX"))
             {
                throw new InvalidEmailException("Invalid e-mail address!", $email);
@@ -40,7 +40,7 @@ class subscribe {
    }
    /* This method would presumably add the user's e-mail address to
        a database. */
-   function subscribeUser() {
+   public function subscribeUser() {
       echo $this->email." added to the database!";
    }
 
@@ -53,8 +53,7 @@ $_POST['email'] = "someuser@example.com";
 /* Attempt to validate and add address to database. */
 if (isset($_POST['email'])) {
      $subscribe = new subscribe();
-     if($subscribe->validateEmail($_POST['email'])) 
+     if($subscribe->validateEmail($_POST['email'])) {
         $subscribe->subscribeUser($_POST['email']);
+     }
 }
-
-?>
