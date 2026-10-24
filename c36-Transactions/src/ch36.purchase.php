@@ -1,6 +1,6 @@
 <?php
    session_start();
-   include "pgsql.class.php";
+   include_once "pgsql.class.php";
    // Retrieve the participant's primary key using some ficticious
    // class that refers to some sort of user session table,
    // mapping a session ID back to a specific user.
@@ -18,24 +18,27 @@
    // Connect to the PostgreSQL database
    $pgsqldb->connect();
    // Start by assuming the transaction operations will all succeed
-   $transactionsuccess = TRUE;
+   $transactionsuccess = true;
    // Start the transaction
    $pgsqldb->begintransaction();
    // Debit the buyer's account
    $query = "UPDATE participant SET cash=cash-$price WHERE participantid=$buyerid";
    $result = $pgsqldb->query($query);
-   if (!$result OR $result->affectedrows() != 1)
-      $transactionsuccess = FALSE;
+   if (!$result || $result->affectedrows() != 1) {
+      $transactionsuccess = false;
+   }
 // Credit seller's account
 $query = "UPDATE participant SET cash=cash+$price WHERE participantid=$sellerid";
 $result = $pgsqldb->query($query);
-if (!$result OR $result->affectedrows() != 1)
-   $transactionsuccess = FALSE;
+if (!$result || $result->affectedrows() != 1) {
+   $transactionsuccess = false;
+}
    // Update the trunk item ownership
    $query = "UPDATE trunk SET participantid=$buyerid WHERE trunkid=$itemid";
    $result = $pgsqldb->query($query);
-   if (!$result OR $result->affectedrows() != 1)
-      $transactionsuccess = FALSE;
+   if (!$result || $result->affectedrows() != 1) {
+      $transactionsuccess = false;
+   }
    // If $transactionstatus is True, commit the transaction
    // Otherwise roll back the changes
    if ($transactionsuccess) {
@@ -45,4 +48,3 @@ if (!$result OR $result->affectedrows() != 1)
       $pgsqldb->rollback();
       echo "There was a problem with the swap! :-(";
    }
-?>
