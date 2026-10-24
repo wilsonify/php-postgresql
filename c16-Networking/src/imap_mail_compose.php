@@ -8,5 +8,3 @@
    $msgbody[1] = $msgpart;
 
    echo nl2br(imap_mail_compose($envelope,$msbody));
-
-?>

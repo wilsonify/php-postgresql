@@ -15,4 +15,3 @@
    }
 
    imap_close($ms);
-?>

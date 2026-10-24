@@ -14,5 +14,3 @@
    $subject = "Test IMAP message";
    $to = "jason@example.com";
    $result=imap_mail($to,$subject,$msgbody,$msgheader);
-
-?>

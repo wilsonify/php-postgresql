@@ -11,4 +11,3 @@
 
    // Display total number of messages in mailbox
    echo "<strong>".count($headers)." messages in the mailbox</strong><br />";
-?>

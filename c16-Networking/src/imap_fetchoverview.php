@@ -16,4 +16,3 @@
          echo "From: ".$value->from."</p>";
       }
    }
-?>

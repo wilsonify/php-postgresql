@@ -23,5 +23,3 @@
 
    // Display the calculated speed in Kilobytes per second
    echo "Your network speed: $speed KB/sec.";
-
-?>

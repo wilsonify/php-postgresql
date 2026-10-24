@@ -6,4 +6,3 @@
    $ms = imap_open($mailserver, $imapUser, $imapPassword);
    imap_createmailbox($ms,$mailserver."/".$mbox);
    imap_close($ms);
-?>

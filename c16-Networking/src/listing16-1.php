@@ -9,7 +9,7 @@
 
    // Which server to scan?
    $target = "www.example.com";
-   
+
    // Build an array of port values
    $range =range($rangeStart, $rangeStop);
 
@@ -18,7 +18,5 @@
    // Execute the scan
    foreach ($range as $port) {
       $result = @fsockopen($target, $port,$errno,$errstr,1);
-      if ($result) echo "<p>Socket open at port $port</p>";
+      if ($result) { echo "<p>Socket open at port $port</p>"; }
    }
-
-?>

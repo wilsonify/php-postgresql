@@ -13,5 +13,3 @@
 
    // Kill the task
    system("killall -q ping");
-
-?>

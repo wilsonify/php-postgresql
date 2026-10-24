@@ -7,5 +7,3 @@
 
    // Kill the task
    system("killall -q nmap");
-
-?>

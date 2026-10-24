@@ -21,5 +21,3 @@
 
    // Close the connection
    imap_close($ms);
-
-?>

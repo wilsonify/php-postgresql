@@ -9,5 +9,3 @@
    $message = imap_fetchstructure($ms,5);
    echo "Message lines: ".$message->lines."<br />";
    echo "Message size: ".$message->bytes." bytes<br />";
-
-?>

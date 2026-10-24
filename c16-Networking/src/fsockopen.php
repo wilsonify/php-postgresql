@@ -18,5 +18,3 @@
 
    // Close the connection
    fclose($http);
-
-?>

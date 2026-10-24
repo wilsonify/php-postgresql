@@ -32,5 +32,3 @@
 
    // Send the message
    mail("student@example.com", "Wi/03 Class Schedule", $body, $headers);
-
-?>

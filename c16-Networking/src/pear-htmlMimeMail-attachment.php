@@ -21,6 +21,3 @@ $mail->addAttachment($attachment, 'chapter16.doc', 'application/vnd.ms-word');
 
 // Send the email to editor@example.com
 $result = $mail->send(array('editor@example.com'));
-
-
-?>

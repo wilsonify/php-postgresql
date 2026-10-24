@@ -11,5 +11,3 @@
    // How many unseen messages?
    echo $status->unseen;
    imap_close($ms);
-
-?>

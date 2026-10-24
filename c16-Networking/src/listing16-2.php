@@ -51,7 +51,7 @@ Subnet Mask:<br />
          echo "<li>Network Address: ". long2ip($na)."</li>";
          echo "<li>Broadcast Address: ". long2ip($ba)."</li>";
          echo "<li>Total Available Hosts: ".($ba - $na - 1)."</li>";
-         echo "<li>Host Range: ". long2ip($na + 1)." -  ". 
+         echo "<li>Host Range: ". long2ip($na + 1)." -  ".
                long2ip($ba - 1)."</li>";
       echo "</ul>";
 }

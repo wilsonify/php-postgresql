@@ -7,5 +7,3 @@
 
    $message = imap_fetchbody($ms,1,"","FT_PEEK");
    echo $message;
-
-?>
