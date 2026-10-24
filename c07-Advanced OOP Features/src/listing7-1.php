@@ -1,5 +1,5 @@
 <?php
-   class corporatedrone {
+   class CorporateDrone {
       private $employeeid;
       private $tiecolor;
 
@@ -20,7 +20,7 @@
       }
    }
    // Create new corporatedrone object
-   $drone1 = new corporatedrone();
+   $drone1 = new CorporateDrone();
 
    // Set the $drone1 employeeid member
    $drone1->setEmployeeID("12345");
