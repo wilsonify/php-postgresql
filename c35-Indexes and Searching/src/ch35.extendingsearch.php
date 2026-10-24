@@ -3,8 +3,8 @@ Search the employee database:<br />
 <form action="searchextended.php" method="post">
 <label for="keyword">Keyword:
 <input id="keyword" type="text" name="keyword" size="20" maxlength="40" value="" /></label><br />
-Field:<br />
-<select name="field">
+<label for="field">Field:</label><br />
+<select id="field" name="field">
    <option value="">Choose field:</option>
    <option value="lastname">Last Name</option>
    <option value="email">E-mail Address</option>
@@ -42,5 +42,3 @@ Field:<br />
          echo "No Results found.";
       }
    }
-?>
-
