@@ -3,13 +3,13 @@
    define("PPO",400);
 
    /* Create the aggregate function. */
-   function total_salary(&$total,$salary)
+   function totalSalary(&$total,$salary)
    {
       $total += $salary;
    }
 
    /* Create the aggregate finalization function. */
-   function convert_to_gold(&$total)
+   function convertToGold(&$total)
    {
       return $total / PPO;
    }
@@ -18,8 +18,8 @@
    $sqldb = sqlite_open("mydatabase.db");
 
    /* Register the aggregate function. */
-   sqlite_create_aggregate($sqldb, "computetotalgold", "total_salary",
-        "convert_to_gold",1);
+   sqlite_create_aggregate($sqldb, "computetotalgold", "totalSalary",
+        "convertToGold",1);
 
    /* Query the database using the UDF. */
    $query = "select computetotalgold(salary) FROM employee";

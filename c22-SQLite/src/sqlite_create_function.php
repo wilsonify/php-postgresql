@@ -3,7 +3,7 @@
    define("PPO",400);
 
    /* Calculate how much gold an employee can purchase with salary. */
-   function convert_salary_to_gold($salary)
+   function convertSalaryToGold($salary)
    {
       return $salary / PPO;
    }
@@ -12,7 +12,7 @@
    $sqldb = sqlite_open("mydatabase.db");
 
    /* Create the user-defined function. */
-   sqlite_create_function($sqldb,"salarytogold", "convert_salary_to_gold", 1);
+   sqlite_create_function($sqldb,"salarytogold", "convertSalaryToGold", 1);
 
    /* Query the database using the UDF. */
    $query = "select salarytogold(salary) FROM employee WHERE empid=1";
