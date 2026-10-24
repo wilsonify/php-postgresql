@@ -1,1 +1,1 @@
-<?="This is another PHP example.";?>
+<?="This is another PHP example.";

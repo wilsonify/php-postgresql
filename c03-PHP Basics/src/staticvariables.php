@@ -1,12 +1,12 @@
 <?php
 
-function keep_track() {
+function keepTrack() {
    static $count  = 0;
    $count++;
    print $count;
    print "<br>";
 }
 
-keep_track();
-keep_track();
-keep_track();
+keepTrack();
+keepTrack();
+keepTrack();

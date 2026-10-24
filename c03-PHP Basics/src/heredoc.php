@@ -1,5 +1,5 @@
 <?php
-$website = "http://www.romatermini.it";
+$website = "https://www.romatermini.it";
 echo <<<EXCERPT
 <p>Rome's central train station, known as <a href = "$website">Roma Termini</a>,
 was built in 1867. Because it had fallen into severe disrepair in the late 20th
