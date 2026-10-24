@@ -1,9 +1,8 @@
 <p>
 Search the employee database:<br />
 <form action="searchextended.php" method="post">
-Keyword:<br />
-<label for="keyword">Keyword:</label><br />
-<input id="keyword" type="text" name="keyword" size="20" maxlength="40" value="" /><br />
+<label for="keyword">Keyword:
+<input id="keyword" type="text" name="keyword" size="20" maxlength="40" value="" /></label><br />
 Field:<br />
 <select name="field">
    <option value="">Choose field:</option>
@@ -16,7 +15,7 @@ Field:<br />
 <?php
    /* If the form has been submitted with a supplied keyword */
    if (isset($_POST['field'])){
-      include "pgsql.class.php";
+      include_once "pgsql.class.php";
       /* Connect to server and select database */
       $pgsqldb = new pgsql("localhost","company","rob","secret");
       $pgsqldb->connect();
