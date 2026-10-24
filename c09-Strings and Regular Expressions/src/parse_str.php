@@ -4,4 +4,3 @@
    // after execution of parse_str(), the following variables are available:
    // $ln = "gilmore"
    // $zip = "43210"
-?>

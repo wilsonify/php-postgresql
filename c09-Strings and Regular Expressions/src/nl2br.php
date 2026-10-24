@@ -5,4 +5,3 @@
    3 cups romaine lettuce";
    // convert the newlines to <br />'s.
    echo nl2br($recipe);
-?>

@@ -19,4 +19,3 @@ logfile;
    $timestamp = substr($log,$pos,$pos2-$pos);
 
    echo "The file $substr was first accessed on: $timestamp";
-?>

@@ -1,4 +1,3 @@
 <?php
-   $url = "sales@example.com"; 
+   $url = "sales@example.com";
    echo ltrim(strstr($url, "@"),"@");
-?>

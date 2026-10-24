@@ -5,4 +5,3 @@
    echo $thing[0];
    echo $thing[1];
    echo $thing[2];
-?>

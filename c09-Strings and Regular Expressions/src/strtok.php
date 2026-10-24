@@ -6,8 +6,7 @@
    $tokenized = strtok($info, $tokens);
    // print out each element in the $tokenized array
    while ($tokenized) {
-      echo "Element = $tokenized<br>"; 
+      echo "Element = $tokenized<br>";
       // Don't include the first argument in subsequent calls.
-      $tokenized = strtok($tokens); 
+      $tokenized = strtok($tokens);
    }
-?>
