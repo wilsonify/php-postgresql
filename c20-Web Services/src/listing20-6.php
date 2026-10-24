@@ -1,6 +1,6 @@
 <?php
 
-   require("nusoap/nusoap.php");
+   require_once "nusoap/nusoap.php";
 
    // Insert your Google API key
    $key = 'INSERT YOUR KEY HERE';
@@ -21,7 +21,5 @@
    $suggestion = $client->call('doSpellingSuggestion', $input);
 
    // Prompt user to consider searching using suggested term
-   echo "Supplied search term not found. Perhaps you meant 
+   echo "Supplied search term not found. Perhaps you meant
          <a href=''>$suggestion</a>?";
-
-?>

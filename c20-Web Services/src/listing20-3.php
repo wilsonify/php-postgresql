@@ -4,7 +4,7 @@ p { font: 11px arial,sans-serif; margin-top: 2px;}
 </style>
 
 <?php
-require("magpie/rss_fetch.inc");
+require_once "magpie/rss_fetch.inc";
 
 // Compile array of feeds
 $feeds = array(

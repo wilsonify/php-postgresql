@@ -3,4 +3,3 @@
    foreach($xml->book as $book) {
       echo $book->author." is ".$book->author->attributes().".<br />";
    }
-?>

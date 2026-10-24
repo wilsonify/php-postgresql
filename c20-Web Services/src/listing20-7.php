@@ -1,10 +1,10 @@
 <?php
 
-   require("nusoap/nusoap.php");
+   require_once "nusoap/nusoap.php";
 
    // Insert your Google API key
    $key = 'INSERT YOUR KEY HERE';
-    
+
    // Point to the WSDL file
    $wsdl = "googleapi/GoogleSearch.wsdl";
 
@@ -21,7 +21,5 @@
    $suggestion = $proxy->doSpellingSuggestion($key, $keyword);
 
    // Prompt user to consider searching using suggested term
-   echo "Supplied search term not found. Perhaps you 
+   echo "Supplied search term not found. Perhaps you
          meant <a href=''>$suggestion</a>?";
-
-?>

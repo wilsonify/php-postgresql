@@ -1,5 +1,5 @@
 <?php
-require("magpie/rss_fetch.inc");
+require_once "magpie/rss_fetch.inc";
 
 // RSS feed location?
 $url = "http://localhost/book/20/blog.xml";
@@ -13,8 +13,6 @@ foreach ($rss->items as $item) {
    $link = $item['link'];
    $title = $item['title'];
    // Not all items necessarily have a description, so test for one.
-   $description = isset($item['description']) ? $item['description'] : "";   
+   $description = isset($item['description']) ? $item['description'] : "";
    echo "<p><a href=\"$link\">$title</a><br />$description</p>";
 }
-
-?>
