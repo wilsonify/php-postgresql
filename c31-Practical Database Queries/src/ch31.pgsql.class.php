@@ -9,30 +9,32 @@ class pgsql {
    private $querycount;  // Total queries executed
    /* Class constructor. Initializes the $host, $user, $passwd
       and $db fields. */
-   function __construct($host, $db, $user, $passwd) {
+   public function __construct($host, $db, $user, $passwd) {
       $this->host = $host;
       $this->user = $user;
       $this->passwd = $passwd;
       $this->db = $db;
    }
    /* Connects to the PostgreSQL Database */
-   function connect(){
+   public function connect(){
       try{
          $this->linkid = @pg_connect("host=$this->host dbname=$this->db
             user=$this->user password=$this->passwd");
-         if (! $this->linkid)
+         if (! $this->linkid) {
             throw new Exception("Could not connect to PostgreSQL server.");
+         }
       }
    catch (Exception $e) {
       die($e->getMessage());
    }
 }
 /* Execute database query. */
-function query($query){
+public function query($query){
    try{
       $this->result = @pg_query($this->linkid,$query);
-      if(! $this->result)
+      if(! $this->result) {
          throw new Exception("The database query failed.");
+      }
    }
    catch (Exception $e){
       echo $e->getMessage();
@@ -41,46 +43,39 @@ function query($query){
    return $this->result;
 }
 /* Determine total rows affected by query. */
-function affectedRows(){
-   $count = @pg_affected_rows($this->linkid);
-   return $count;
+public function affectedRows(){
+   return @pg_affected_rows($this->linkid);
 }
 /* Determine total rows returned by query */
-function numRows(){
-   $count = @pg_num_rows($this->result);
-   return $count;
+public function numRows(){
+   return @pg_num_rows($this->result);
 }
 /* Return query result row as an object. */
-function fetchObject(){
-   $row = @pg_fetch_object($this->result);
-   return $row;
+public function fetchObject(){
+   return @pg_fetch_object($this->result);
 }
 /* Return query result row as an indexed array. */
-function fetchRow(){
-   $row = @pg_fetch_row($this->result);
-   return $row;
+public function fetchRow(){
+   return @pg_fetch_row($this->result);
 }
 /* Return query result row as an associated array. */
-function fetchArray(){
-   $row = @pg_fetch_array($this->result);
-   return $row;
+public function fetchArray(){
+   return @pg_fetch_array($this->result);
 }
    /* Return total number of queries executed during
       lifetime of this object. Not required, but
       interesting nonetheless. */
-   function numQueries(){
+   public function numQueries(){
       return $this->querycount;
    }
 }
 /* Return the number of fields in a result set */
 function numberFields() {
-   $count = @pg_num_fields($this->result);
-   return $count;
+   return @pg_num_fields($this->result);
 }
 /* Return a field name given an integer offset. */
 function fieldName($offset){
-   $field = @pg_field_name($this->result, $offset);
-   return $field;
+   return @pg_field_name($this->result, $offset);
 }
 function getResultAsTable() {
    if ($this->numrows() > 0) {
@@ -97,8 +92,9 @@ function getResultAsTable() {
       // Output the table data
       while ($row = $this->fetchRow()){
           $resultHTML .= "<tr>\n";
-          for ($i = 0; $i < $fieldCount; $i++)
+          for ($i = 0; $i < $fieldCount; $i++) {
              $resultHTML .= "<td>".htmlentities($row[$i])."</td>";
+          }
           $resultHTML .= "</tr>\n";
       }
       // Close the table
@@ -133,5 +129,3 @@ function pageLinks($totalpages, $currentpage, $pagesize, $parameter) {
    }
    return $pageLinks;
 }
-
-?>

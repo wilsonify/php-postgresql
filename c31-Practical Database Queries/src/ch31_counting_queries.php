@@ -1,5 +1,5 @@
 <?php
-   include "pgsql.class.php";
+   include_once "pgsql.class.php";
    // Create a new pgsql object
    $pgsqldb = new pgsql("localhost","company","rob","secret");
    // Connect to the database server and select a database
@@ -12,4 +12,3 @@
    $pgsqldb->query($query2);
    // Output the total number of queries executed.
    echo "Total number of queries executed: ".$pgsqldb->numQueries();
-?>

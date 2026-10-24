@@ -1,5 +1,5 @@
 <?php
-   include "pgsql.class.php";
+   include_once "pgsql.class.php";
    $pgsqldb = new pgsql("localhost","company","rob","secret");
    $pgsqldb->connect();
    // Set the number of entries per page
@@ -29,5 +29,3 @@
    }
 
 	echo "<p>Pages: ".pageLinks($totalpages, $currentpage, $pagesize, "recordstart")."</p>";
-
-?>
