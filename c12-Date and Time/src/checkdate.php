@@ -8,5 +8,3 @@ echo checkdate(03, 29, 2004);
 
 echo checkdate(03, 29, 2005);
 // returns false, because 2005 is not a leap year
-
-?>

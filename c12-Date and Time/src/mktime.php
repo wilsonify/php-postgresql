@@ -10,5 +10,3 @@ $difference = $taxday - $now;
 $hours = round($difference / 60 / 60);
 
 echo "Only $hours hours until tax day!";
-
-?>

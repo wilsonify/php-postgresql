@@ -5,5 +5,3 @@ $date->setDMY(28,4,2006);
 $date->addYears(4);
 $dcs = $date->getArray();
 print_r($dcs);
-
-?>
