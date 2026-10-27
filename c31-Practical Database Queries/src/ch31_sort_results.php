@@ -1,5 +1,5 @@
 <?php
-   include_once "pgsql.class.php";
+   include_once __DIR__ . "/ch31.pgsql.class.php";
    $pgsqldb = new pgsql("localhost","company","rob","secret");
    $pgsqldb->connect();
    // Determine what kind of sort request has been submitted
