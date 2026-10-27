@@ -1,6 +1,6 @@
 <?php
    session_start();
-   include_once "pgsql.class.php";
+   include_once __DIR__ . "/../../c31-Practical Database Queries/src/ch31.pgsql.class.php";
    // Retrieve the participant's primary key using some ficticious
    // class that refers to some sort of user session table,
    // mapping a session ID back to a specific user.
