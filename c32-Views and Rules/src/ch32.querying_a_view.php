@@ -1,5 +1,5 @@
 <?php
-   include_once "pgsql.class.php";
+   include_once __DIR__ . "/../../c31-Practical Database Queries/src/ch31.pgsql.class.php";
    // Create new pgsql object
    $pgsqldb = new pgsql("localhost","rob","rob","secret");
    // Connect to the database server and select a database
