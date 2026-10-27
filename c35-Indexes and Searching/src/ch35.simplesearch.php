@@ -10,7 +10,7 @@ Last Name:<br />
 <?php
    /* If the form has been submitted with a supplied last name */
    if (isset($_POST['lastname'])){
-      include_once "pgsql.class.php";
+      include_once __DIR__ . "/../../c31-Practical Database Queries/src/ch31.pgsql.class.php";
       // Connect to server and select database
       $pgsqldb = new pgsql("localhost","company","rob","secret");
       $pgsqldb->connect();

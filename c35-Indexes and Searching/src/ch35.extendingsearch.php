@@ -15,7 +15,7 @@ Search the employee database:<br />
 <?php
    /* If the form has been submitted with a supplied keyword */
    if (isset($_POST['field'])){
-      include_once "pgsql.class.php";
+      include_once __DIR__ . "/../../c31-Practical Database Queries/src/ch31.pgsql.class.php";
       /* Connect to server and select database */
       $pgsqldb = new pgsql("localhost","company","rob","secret");
       $pgsqldb->connect();
