@@ -22,20 +22,17 @@
    // Start the transaction
    $pgsqldb->begintransaction();
    // Debit the buyer's account
-   $query = "UPDATE participant SET cash=cash-$price WHERE participantid=$buyerid";
-   $result = $pgsqldb->query($query);
+   $result = $pgsqldb->query("UPDATE participant SET cash=cash-$1 WHERE participantid=$2", [$price, $buyerid]);
    if (!$result || $result->affectedrows() != 1) {
       $transactionsuccess = false;
    }
 // Credit seller's account
-$query = "UPDATE participant SET cash=cash+$price WHERE participantid=$sellerid";
-$result = $pgsqldb->query($query);
+$result = $pgsqldb->query("UPDATE participant SET cash=cash+$1 WHERE participantid=$2", [$price, $sellerid]);
 if (!$result || $result->affectedrows() != 1) {
    $transactionsuccess = false;
 }
    // Update the trunk item ownership
-   $query = "UPDATE trunk SET participantid=$buyerid WHERE trunkid=$itemid";
-   $result = $pgsqldb->query($query);
+   $result = $pgsqldb->query("UPDATE trunk SET participantid=$1 WHERE trunkid=$2", [$buyerid, $itemid]);
    if (!$result || $result->affectedrows() != 1) {
       $transactionsuccess = false;
    }

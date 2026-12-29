@@ -15,10 +15,10 @@ Last Name:<br />
       $pgsqldb = new pgsql("localhost","company","rob","secret");
       $pgsqldb->connect();
       /* Set the posted variable to a convenient name */
-      $lastname = $_POST['lastname'];
-      /* Query the employee table */
+      $lastname = $_POST['lastname'] ?? '';
+      /* Query the employee table with a bound parameter */
       $pgsqldb->query("SELECT firstname, lastname, email FROM employee
- WHERE lastname='$lastname'");
+ WHERE lastname = $1", [$lastname]);
      /* If records are found, output the firstname, lastname,
          and email of each record */
      if ($pgsqldb->numrows() > 0){

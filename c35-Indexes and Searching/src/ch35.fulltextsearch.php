@@ -15,13 +15,13 @@ Keywords:<br />
       $pgsqldb = new pgsql("localhost","company","rob","secret");
       $pgsqldb->connect();
       /* Set the posted variable to a convenient name */
-      $keywords = $_POST['keywords'];
+      $keywords = $_POST['keywords'] ?? '';
       /* Multiple keywords need to be separated by | rather
           than spaces */
       $searchTerms = str_replace(' ','|',$keywords);
-      /* Create the query */
+      /* Create the query with a bound parameter */
       $pgsqldb->query("SELECT name, url FROM webresource WHERE
- description_fti_idx @@ to_tsquery('default', '$searchTerms')");
+ description_fti_idx @@ to_tsquery('default', $1)", [$searchTerms]);
       /* Output any retrieved rows or display appropriate message */
       if ($pgsqldb->numrows() > 0){
          while ($row = $pgsqldb->fetchobject()) {
