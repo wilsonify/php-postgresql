@@ -20,16 +20,16 @@ Search the employee database:<br />
       $pgsqldb = new pgsql("localhost","company","rob","secret");
       $pgsqldb->connect();
       /* Set the posted variables to a convenient name */
-      $keyword = $_POST['keyword'];
+      $keyword = $_POST['keyword'] ?? '';
       $field = $_POST['field'];
-      /* Create the query */
+      /* Create the query using bound parameters */
       if ($field == "lastname") {
          $pgsqldb->query("SELECT firstname, lastname, email FROM
- employee WHERE lastname='$keyword'");
+ employee WHERE lastname = $1", [$keyword]);
       }
       elseif ($field == "email") {
          $pgsqldb->query("SELECT firstname, lastname, email FROM
- employee WHERE email='$keyword'");
+ employee WHERE email = $1", [$keyword]);
       }
       /* If records are found, output the firstname, lastname, and
          email of each record */
