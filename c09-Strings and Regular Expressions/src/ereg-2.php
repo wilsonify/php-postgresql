@@ -1,13 +1,13 @@
 <?php
-   $url = "http://www.apress.com";
+   $url = "https://www.apress.com";
 
    // break $url down into three distinct pieces:
-   // "http://www", "apress", and "com"
-   $parts = ereg("^(http://www)\.([[:alnum:]]+)\.([[:alnum:]]+)", $url, $regs);
+   // "https://www", "apress", and "com"
+   $parts = ereg("^(https://www)\.([[:alnum:]]+)\.([[:alnum:]]+)", $url, $regs);
 
-   echo $regs[0];     // outputs the entire string "http://www.apress.com"
+   echo $regs[0];     // outputs the entire string "https://www.apress.com"
    echo "<br>";
-   echo $regs[1];     // outputs "http://www"
+   echo $regs[1];     // outputs "https://www"
    echo "<br>";
    echo $regs[2];     // outputs "apress"
    echo "<br>";

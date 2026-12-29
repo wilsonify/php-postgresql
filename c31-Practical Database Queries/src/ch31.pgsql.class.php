@@ -29,9 +29,9 @@ class Pgsql {
    }
 }
 /* Execute database query. */
-public function query($query){
+public function query($query, array $params = []){
    try{
-      $this->result = @pg_query($this->linkid,$query);
+      $this->result = @pg_query_params($this->linkid, $query, $params);
       if(! $this->result) {
          throw new Exception("The database query failed.");
       }
@@ -113,10 +113,12 @@ function pageLinks($totalpages, $currentpage, $pagesize, $parameter) {
    $recordstart = 0;
    // Initialize page links
    $pageLinks = '';
+   $self = htmlspecialchars($_SERVER['PHP_SELF'] ?? '', ENT_QUOTES, 'UTF-8');
+   $parameter = urlencode($parameter);
    while ($page <= $totalpages) {
       // Link the page if it isn't the current one
       if ($page != $currentpage) {
-         $pageLinks .= "<a href=\"".$_SERVER['PHP_SELF'].
+         $pageLinks .= "<a href=\"".$self.
          "?$parameter=$recordstart\">$page</a> ";
       // If the current page, just list the number
       }

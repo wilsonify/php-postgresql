@@ -28,6 +28,7 @@ ALTER TABLE webresource ADD COLUMN description_fti_idx tsvector;
 CREATE INDEX webresource_description_fts_idx ON webresource USING
  gist(description_fti_idx);
 
-UPDATE webresource SET description_fti_idx = to_tsvector('default',description);
+UPDATE webresource SET description_fti_idx = to_tsvector('default',description)
+ WHERE description_fti_idx IS NULL;
 
 
